@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const BUDGET = 1.4e7; // nodes per cube on average; a cube that finishes early leaves its rest to the next
+const BUDGET = 7e7; // nodes per cube on average; a cube that finishes early leaves its rest to the next
 let cubeBudget = BUDGET;
 
 type C = { cp: number[]; co: number[]; ep: number[]; eo: number[] };
